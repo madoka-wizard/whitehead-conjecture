@@ -1,4 +1,8 @@
-import OAI.GroupTheory.Kervaire.SpectralMeasures
+module
+
+public import OAI.GroupTheory.Kervaire.SpectralMeasures
+
+@[expose] public section
 
 namespace OAI
 
@@ -127,6 +131,8 @@ theorem vectorCLM_complexify_real (U : Operator H) [hU : IsStarNormal U] (ξ : H
   change star (vectorCLM ξ (cfcHom hU (complexify f))) = _
   rw [← vectorCLM_star, ← map_star]
   congr 2
+  ext z
+  simp [complexify]
 
 /-- Every continuous function on the compact spectral space is integrable. -/
 theorem integrable_continuous_map {E : Type*} [NormedAddCommGroup E]

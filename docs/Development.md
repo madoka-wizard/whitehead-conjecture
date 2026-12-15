@@ -28,9 +28,9 @@ lake build
 
 The public results are in [`Whitehead.lean`](../WhiteheadDirect/Whitehead.lean).
 The theorems in [`Main.lean`](../WhiteheadDirect/Main.lean) separate the
-geometric and algebraic inputs. [`directTheorem`](../WhiteheadDirect/Whitehead.lean#L16-L17)
-combines [the geometric argument](../WhiteheadDirect/PolygonalComplete.lean#L14-L19)
-with [coefficient injectivity](../WhiteheadDirect/IdentityBridge.lean#L23-L33).
+geometric and algebraic inputs. [`directTheorem`](../WhiteheadDirect/Whitehead.lean#L20-L21)
+combines [the geometric argument](../WhiteheadDirect/PolygonalComplete.lean#L18-L23)
+with [coefficient injectivity](../WhiteheadDirect/IdentityBridge.lean#L27-L37).
 See the [proof map](Proof.md) for the intermediate steps.
 
 ## Inspecting assumptions
@@ -61,5 +61,5 @@ License 2.0. The source files retain their attribution and adaptation notes.
 
 | Source | Examples in this repository | License |
 | --- | --- | --- |
-| [OpenAI Math](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1) | [Kervaire modules](../OAI/GroupTheory/Kervaire/), [lifted CW structures](../CyclicTowers/LiftedCW.lean), [disk extension](../CyclicTowers/DiskPort.lean) | [`LICENSE-OpenAI`](../LICENSE-OpenAI) |
-| [Tau Ceti](https://github.com/TauCetiProject/TauCeti/tree/22551463964c5558f34eb05c0bf847b3daa36760) | [Cyclic covers](../CyclicTowers/CyclicCover.lean), [pointed covers](../WhiteheadDirect/ConseqCover.lean) | [`LICENSE-TauCeti`](../LICENSE-TauCeti) |
+| [OpenAI Math](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1) | [Kervaire modules](../OAI/GroupTheory/Kervaire/), [lifted CW structures](../CyclicTowers/LiftedCW.lean), [disk extension](../CyclicTowers/DiskPort.lean) | [`LICENSE`](../LICENSE) |
+| [Tau Ceti](https://github.com/TauCetiProject/TauCeti/tree/22551463964c5558f34eb05c0bf847b3daa36760) | [Cyclic covers](../CyclicTowers/CyclicCover.lean), [pointed covers](../WhiteheadDirect/ConseqCover.lean) | [`LICENSE`](../LICENSE) |
