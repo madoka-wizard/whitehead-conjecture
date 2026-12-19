@@ -1,5 +1,7 @@
 # Whitehead's asphericity conjecture in Lean 4
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-19-000080.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000080)
+
 We prove that every map from a finite connected two-complex with vanishing
 first rational homology to a subcomplex of a contractible two-complex is
 nullhomotopic. Consequently, subcomplexes of aspherical two-complexes are
@@ -8,6 +10,8 @@ relies on the solvability of nonsingular systems of equations over arbitrary
 groups.
 
 This repository contains a complete Lean 4 formalization of our results.
+
+Registered in Palomar as [PALOMAR-2026-12-19-000080, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000080&version=1), with Mathlib-only statement dependencies and a verified proof at commit [`1aae4aa`](https://github.com/madoka-wizard/whitehead-conjecture/tree/1aae4aa7968e74661330b5635e371ce66493bca1).
 
 The [paper, arXiv:2612.22493](https://arxiv.org/abs/2612.22493), is by
 Laurent Bartholdi, Vasily Ionin, Artem Kuzminskiy and Roman Mikhailov.
